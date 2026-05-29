@@ -113,6 +113,22 @@ Users may request:
 
 Requests can be sent to: lev.dev.apps@gmail.com
 
+How to Delete Your Motty Account
+
+You can delete your account directly in the Motty app.
+
+Steps:
+
+Open the Motty app.
+Go to Profile.
+Tap Edit Profile.
+Select Delete Account.
+Confirm deletion.
+After confirmation, your account is deleted permanently and immediately. Deleted accounts and related data cannot be restored.
+
+If you have an active subscription, you may also need to cancel it separately in your app store settings.
+
+
 NOTIFICATIONS
 
 Motty may send notifications about water, nutrition, progress, reports, or other features if the user has granted permission.
@@ -189,6 +205,19 @@ Motty может запрашивать разрешение на доступ �
 Если пользователь отправляет фото блюда или описание еды, эти данные могут быть обработаны на серверах приложения или сторонних технологических провайдеров, которые помогают выполнить распознавание и анализ.
 
 Мы не рекомендуем вводить в приложение лишние персональные, медицинские или конфиденциальные сведения, если они не нужны для работы функции.
+
+Как удалить аккаунт в Motty
+
+Вы можете удалить аккаунт прямо в приложении Motty.
+
+Инструкция:
+
+Откройте приложение Motty.
+Перейдите в раздел Профиль.
+Нажмите Редактировать профиль.
+Выберите Удалить аккаунт.
+Подтвердите удаление.
+После подтверждения аккаунт удаляется навсегда и сразу. Восстановить удалённый аккаунт и связанные с ним данные будет невозможно.
 
 ФОТО, КАМЕРА И ГАЛЕРЕЯ
 
